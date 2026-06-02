@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice Components</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="brand">MyLogo</div>
+
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Projects</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- CARD -->
+  <section class="card-section">
+    <div class="card">
+      <img src="https://picsum.photos/400/250" alt="Card Image">
+
+      <div class="card-body">
+        <h2>Card Title</h2>
+        <p>This is a reusable card component.</p>
+
+        <div class="tags">
+          <span>HTML</span>
+          <span>CSS</span>
+        </div>
+
+        <button>Read More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing">
+
+    <div class="plan">
+      <h2>Basic</h2>
+      <h3>$9</h3>
+
+      <ul class="features">
+        <li>1 User</li>
+        <li>Basic Support</li>
+        <li>5GB Storage</li>
+      </ul>
+
+      <button>Choose</button>
+    </div>
+
+    <div class="plan recommended">
+      <h2>Pro</h2>
+      <h3>$29</h3>
+
+      <ul class="features">
+        <li>10 Users</li>
+        <li>Priority Support</li>
+        <li>100GB Storage</li>
+      </ul>
+
+      <button>Choose</button>
+    </div>
+
+    <div class="plan">
+      <h2>Enterprise</h2>
+      <h3>$99</h3>
+
+      <ul class="features">
+        <li>Unlimited Users</li>
+        <li>24/7 Support</li>
+        <li>1TB Storage</li>
+      </ul>
+
+      <button>Choose</button>
+    </div>
+
+  </section>
+
+  <!-- FORM -->
+  <section class="form-section">
+    <form>
+
+      <div class="progress">
+        <div class="progress-fill"></div>
+      </div>
+
+      <h2>Register</h2>
+
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="agree">
+        <label for="agree">Accept Terms</label>
+      </div>
+
+      <button type="submit">Submit</button>
+
+    </form>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+
+    <div class="gallery-item">
+      <img src="https://picsum.photos/500/500?1" alt="">
+      <div class="overlay">Image 1</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://picsum.photos/500/500?2" alt="">
+      <div class="overlay">Image 2</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://picsum.photos/500/500?3" alt="">
+      <div class="overlay">Image 3</div>
+    </div>
+
+  </section>
+
+</body>
+</html>

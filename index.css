@@ -1,0 +1,304 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: #111;
+  color: white;
+
+  padding: 1rem 2rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* CARD */
+
+.card-section {
+  padding: 3rem;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 350px;
+  border-radius: 12px;
+  overflow: hidden;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1rem;
+}
+
+.tags {
+  margin: 1rem 0;
+}
+
+.tags span {
+  background: #eee;
+  padding: 0.3rem 0.6rem;
+  border-radius: 5px;
+  margin-right: 0.5rem;
+}
+
+.card button {
+  padding: 0.7rem 1rem;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* PRICING */
+
+.pricing {
+  padding: 4rem 2rem;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 2rem;
+}
+
+.plan {
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.features {
+  list-style: none;
+  margin: 1rem 0;
+}
+
+.features li {
+  margin: 0.6rem 0;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.features li::before {
+  content: "✓";
+  color: green;
+  position: absolute;
+  left: 0;
+}
+
+.plan button {
+  padding: 0.7rem 1rem;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+.recommended {
+  transform: scale(1.05);
+  border: 2px solid black;
+}
+
+/* FORM */
+
+.form-section {
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+form {
+  width: 400px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.progress {
+  width: 100%;
+  height: 8px;
+  background: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 50%;
+  height: 100%;
+  background: black;
+}
+
+input[type="text"],
+input[type="email"] {
+  padding: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+
+input:focus {
+  outline: 3px solid rgba(0,123,255,0.25);
+  outline-offset: 3px;
+  border-color: blue;
+}
+
+input:valid {
+  border-color: green;
+}
+
+input:invalid {
+  border-color: red;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #333;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"]:checked {
+  background: black;
+}
+
+form button {
+  padding: 1rem;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* GALLERY */
+
+.gallery {
+  padding: 4rem 2rem;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 1rem;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-item img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0,0,0,0.5);
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.gallery-item:hover .overlay {
+  opacity: 1;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+
+    width: 200px;
+    padding: 1rem;
+
+    background: #111;
+
+    flex-direction: column;
+    display: none;
+  }
+
+  #menu-toggle:checked + .hamburger + .nav-links {
+    display: flex;
+  }
+
+  form {
+    width: 100%;
+  }
+}
